@@ -4,7 +4,7 @@ A semantic routing index for navigating the Anthropic Agent Skills repository.
 This lightweight map enables agents to quickly identify and retrieve only the context they need.
 
 > **Note**: This file is auto-generated. Do not edit manually.
-> **Last updated**: 2025-12-19 06:27:20 UTC
+> **Last updated**: 2025-12-19 06:45:53 UTC
 
 ---
 
@@ -392,6 +392,20 @@ This map uses a hierarchical structure:
 ---
 
 ## Other
+
+### [architecture-diagrams](skills/architecture-diagrams/SKILL.md)
+
+**Use this when**: Generate architecture diagrams from documentation maps, codebases, or system descriptions. Produces Mermaid, D2, or PlantUML diagrams. Use when user asks to visualize system architecture, create co...
+
+**Contents**:
+- Architecture Diagram Generator
+  - Supported Output Formats
+  - Diagram Types
+  - Workflow
+  - Helper Scripts
+  - Best Practices
+  - Example: Skills Repository Architecture
+  - Keywords
 
 ### [3p-updates](skills/internal-comms/examples/3p-updates.md)
 
