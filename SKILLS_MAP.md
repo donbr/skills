@@ -4,7 +4,7 @@ A semantic routing index for navigating the Anthropic Agent Skills repository.
 This lightweight map enables agents to quickly identify and retrieve only the context they need.
 
 > **Note**: This file is auto-generated. Do not edit manually.
-> **Last updated**: 2025-12-19 06:45:53 UTC
+> **Last updated**: 2025-12-21 04:09:18 UTC
 
 ---
 
